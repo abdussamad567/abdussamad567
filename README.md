@@ -1,16 +1,20 @@
-## Hi there 👋
+## Hi, I'm Abdus samad 👋
 
-<!--
-**abdussamad567/abdussamad567** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a MERN stack developer learning by building real-world projects and contributing to open source.
 
-Here are some ideas to get you started:
+### 🚀 What I’m doing
+- Building projects using MERN stack
+- Contributing to open-source startup repositories
+- Improving backend, frontend, and API skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Tech Stack
+- MongoDB
+- Express.js
+- React
+- Node.js
+- JavaScript
+- Git & GitHub
+
+### 🎯 Current Goal
+Get remote-ready by contributing to real startup codebases and growing as a full-stack developer.
+
